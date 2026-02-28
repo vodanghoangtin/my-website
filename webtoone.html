@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Website Siêu Ngầu</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: 50px;
+    margin-top: 50px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00ffcc; }
+    to { text-shadow: 0 0 30px #00ffcc; }
+}
+
+p {
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+img {
+    width: 200px;
+    border-radius: 20px;
+    margin: 20px;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.1) rotate(3deg);
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: #00ffcc;
+    color: black;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+.hacker {
+    font-family: monospace;
+    color: #00ff00;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Hoàng Tín 🚀</h1>
+<p>Chào mừng đến với website siêu ngầu của tôi</p>
+
+<img src="https://i.imgur.com/8Km9tLL.jpg">
+
+<br>
+
+<button onclick="showMessage()">Bấm thử đi 😎</button>
+
+<div class="hacker" id="hack"></div>
+
+<script>
+function showMessage() {
+    alert("Bạn vừa kích hoạt chế độ hacker 😈");
+    typeEffect();
+}
+
+function typeEffect() {
+    let text = ">>> HỆ THỐNG ĐÃ KÍCH HOẠT...";
+    let i = 0;
+    let speed = 50;
+    let hackDiv = document.getElementById("hack");
+    hackDiv.innerHTML = "";
+
+    function typing() {
+        if (i < text.length) {
+            hackDiv.innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typing, speed);
+        }
+    }
+    typing();
+}
+</script>
+
+</body>
+</html>
